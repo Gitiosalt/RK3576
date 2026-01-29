@@ -1,0 +1,3 @@
+/mnt/hgfs/SharedFolders/arm_controller/build/CMakeFiles/arm_controller.dir
+/mnt/hgfs/SharedFolders/arm_controller/build/CMakeFiles/edit_cache.dir
+/mnt/hgfs/SharedFolders/arm_controller/build/CMakeFiles/rebuild_cache.dir

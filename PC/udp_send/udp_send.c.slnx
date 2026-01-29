@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="udp_send.c.vcxproj" Id="f2868aef-7ec7-445a-96a2-e9e6026d9123" />
+</Solution>
